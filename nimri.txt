@@ -2,3 +2,4 @@ Nama: Nimri
 Umur: 21
 pekerjaan :Mahasiswa
 Alamat : Sanjuan 1
+bulan lahir : November
