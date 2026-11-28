@@ -1,3 +1,4 @@
-nama: Nimri 
-umur: 21
-pekerjaan :-
+Nama: Nimri 
+Umur: 21
+pekerjaan :Mahasiswa
+Alamat : Sanjuan 1
