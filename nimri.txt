@@ -1,0 +1,3 @@
+nama: Nimri 
+umur: 21
+pekerjaan :-
